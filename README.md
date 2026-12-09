@@ -1,4 +1,4 @@
-# TeamHub – Full-Stack Employee Management
+# NexoraTeam – Full-Stack Employee Management
 
 | Layer | Tech |
 |---|---|
